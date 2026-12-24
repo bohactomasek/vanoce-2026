@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10271f">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Tajemství vánočních dárků · Vánoce 2026</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="preload" href="./assets/serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./script.js"></script>
+</head>
+<body>
+  <div class="scenery" aria-hidden="true">
+    <div class="corner left"><i class="ball red"></i><i class="ball gold"></i></div>
+    <div class="corner right"><i class="ball gold"></i><i class="ball red"></i></div>
+    <div class="bough left"></div><div class="bough right"></div>
+    <div class="dust"></div>
+  </div>
+  <main id="app">
+    <noscript>Pro otevření vánoční hry zapni v prohlížeči JavaScript.</noscript>
+  </main>
+
+  <dialog id="restart" aria-labelledby="restart-title" aria-describedby="restart-info">
+    <h2 id="restart-title">Začít znovu?</h2>
+    <p id="restart-info">Přijdeš o dosavadní postup a všechny získané znaky hesla.</p>
+    <button class="primary" id="confirm-restart">Restartovat hru</button>
+    <button class="subtle" id="cancel-restart" autofocus>Zrušit</button>
+  </dialog>
+
+  <dialog id="viewer" aria-label="Vánoční obrázek">
+    <div class="viewer-header">
+      <span>Vánoční obrázek</span>
+      <button id="close-viewer" aria-label="Zavřít obrázek" autofocus>×</button>
+    </div>
+    <div id="viewport"><img id="detail" draggable="false" alt="Dárky s visačkami u stromečku"></div>
+    <div class="viewer-controls">
+      <button id="zoom-out" aria-label="Oddálit">−</button>
+      <button id="zoom-fit" aria-label="Zobrazit celý obrázek">100 %</button>
+      <button id="zoom-in" aria-label="Přiblížit">+</button>
+    </div>
+  </dialog>
+  <div id="snow" aria-hidden="true"></div>
+</body>
+</html>
